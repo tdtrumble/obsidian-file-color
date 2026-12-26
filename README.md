@@ -5,6 +5,16 @@
 ## What is this?
 This is a plugin for [Obsidian](https://obsidian.md), which allows you to select colors for your files and folders in the file explorer.
 
+## Install on iOS
+
+Download and unzip [the iOS package](./dist/obsidian-file-color-ios.zip). Move the extracted `obsidian-file-color` folder to **On My iPhone/iPad → a-Shell** in Files. In a-Shell, run `pickFolder`, select your Obsidian vault folder, then run the copy command. [a-Shell folder access](https://holzschu.github.io/a-Shell_iOS/changelog/)
+
+```sh
+mkdir -p .obsidian/plugins && cp -R ~/Documents/obsidian-file-color .obsidian/plugins/
+```
+
+You can also use a file browser that shows hidden folders to copy `obsidian-file-color` into `.obsidian/plugins` inside your vault. Reopen Obsidian and enable **File Color** under **Settings → Community plugins**.
+
 ## Usage
 
 Setting the color for a file or folder is done by right clicking on the file in the file explorer and selecting `Set color`. This opens a modal where you can select all the colors defined in the plugin palette.
